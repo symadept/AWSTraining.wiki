@@ -3,7 +3,10 @@
 1. AWS Best Cloud Practices: http://bit.ly/2ziWJWp
 1. Guru of the Week on FB Page /acloudguru
 
-# Concepts & Components Introduction:
+# Concepts & Components 
+## Introduction:
+
+
 ## Region & Availability Zone (AZ)
 Region is the Geographical area whereas AZ is a Data Center. Region may contain 2/more AZs
 
