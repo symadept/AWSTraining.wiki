@@ -9,8 +9,23 @@
 
 ![AWS Platform Services - Subcomponents](https://github.com/symadept/AWSTraining/blob/develop/Resources/images/Concepts%26Components_AWS_ServicePortal.png)
 
-## Region & Availability Zone (AZ)
-Region is the Geographical area whereas AZ is a Data Center. Region may contain 2/more AZs
+## Region, Availability Zone (AZ) and Edge Locations
+### Region vs AZ
+![Region & AZ](https://github.com/symadept/AWSTraining/blob/develop/Resources/images/Region_AZ.png)
+1. Region is the Physical Geographical area whereas AZ is a Data Center.
+1. Region may contain 2/more AZs.
+1. AZ One/More DC with Redundant Power, Networking and Connectivity, Housed in separate facilities.
+
+### Edge Location
+1. Endpoint for AWS used for Caching content
+1. Consists of Cloudfront, Amazon's CDN
+1. The very first user would see latency and successive users from there would start seeing MINIMAL latency
+1. 96 Edge locations currently
+
+### Doubts
+1. Can Edge Location be an AZ or Region?
+
+
 
 # Exam prep Tips
 VPC, VPN, IAM, SWF, AWS Lambda to automate it, Linux Academy, Cloud Guru, FAQs, Balancing works, cloud front works, API Gateway works, Bootstrap instances, RDS, dynamoDB, EC2, Labs
