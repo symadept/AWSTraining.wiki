@@ -5,8 +5,8 @@
 
 # Concepts & Components 
 ## Introduction:
-[[Resources/images/Concepts&Components_AWS Platfrom]]
-[[Resources/images/Concepts&Components_AWS Portal]]
+[[Resources/images/Concepts&Components_AWS_Platfrom]]
+[[Resources/images/Concepts&Components_AWS_ServicePortal]]
 
 ## Region & Availability Zone (AZ)
 Region is the Geographical area whereas AZ is a Data Center. Region may contain 2/more AZs
