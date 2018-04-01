@@ -28,4 +28,7 @@
 
 
 # Exam prep Tips
+1. Core IaaS AWS Components
+	1. IAM, VPC, EC2. EBS. S3. ELB. ASG
+	1. RDS and DDB uses
 VPC, VPN, IAM, SWF, AWS Lambda to automate it, Linux Academy, Cloud Guru, FAQs, Balancing works, cloud front works, API Gateway works, Bootstrap instances, RDS, dynamoDB, EC2, Labs
