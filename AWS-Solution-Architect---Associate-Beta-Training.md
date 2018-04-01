@@ -25,10 +25,30 @@
 ### Doubts
 1. Can Edge Location be an AZ or Region?
 
+# Components
+## Compute
+### EC2: 
+1. Elastic Compute Cloud (Cloud Compute) - Virtual Machines
+
+### EC2 Container Service: 
+1. Where you run, manage/scale Docker containers
+
+### Elastic Beanstalk: 
+1. Kind of a Content store, one with NO AWS Knowledge can upload code, EC2 Instances, Load Balancers etc.
+1. DevOps protocols
+
+### Lambda: 
+1. Piece of code that you upload and control its execution
+1. No OS or Machines
+1. Ex: Create a Lambda function to upload Image which allows to put some text and provide notifications
+
+
+
 
 
 # Exam prep Tips
 1. Core IaaS AWS Components
 	1. IAM, VPC, EC2. EBS. S3. ELB. ASG
 	1. RDS and DDB uses
+	1. Know how to deeply implement API Gateway, Lambda, ECS, SWF, SQS, SNS, etc,
 VPC, VPN, IAM, SWF, AWS Lambda to automate it, Linux Academy, Cloud Guru, FAQs, Balancing works, cloud front works, API Gateway works, Bootstrap instances, RDS, dynamoDB, EC2, Labs
