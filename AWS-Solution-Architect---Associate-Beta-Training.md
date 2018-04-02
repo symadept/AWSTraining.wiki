@@ -145,4 +145,4 @@
 	1. Know how to deeply implement API Gateway, Lambda, ECS, SWF, SQS, SNS, etc,
 VPC, VPN, IAM, SWF, AWS Lambda to automate it, Linux Academy, Cloud Guru, FAQs, Balancing works, cloud front works, API Gateway works, Bootstrap instances, RDS, dynamoDB, EC2, Labs
 	1. http://mistwire.com/2016/05/aws-certified-solutions-architect-associate-study-notes/
-	1. [[7 Tips to Pass AWS-CSA] https://www.cloudassessments.com/blog/7-tips-to-pass-aws-certification-exam-the-weeks-before/]
+	1. [7 Tips to Pass AWS-CSA] (https://www.cloudassessments.com/blog/7-tips-to-pass-aws-certification-exam-the-weeks-before/)
