@@ -99,28 +99,35 @@
 1. Migrating Terabytes of data manually moving to AWS
 
 ## Networking & Content Delivery
-###VPC - Amazon Virtual Private Cloud (Virtual Data Centers)
+### VPC - Amazon Virtual Private Cloud (Virtual Data Centers)
 1. Configure File Vaults, AZs, Network side of things like ACOs, Routing tables
 1. Very important for the Exam
 
-###CloudFront - Amazon Content Delivery Network (CDN)
+### CloudFront - Amazon Content Delivery Network (CDN)
 1. Media files are accessed from Edge Locations
 
-###Route53 - Amazon DNS Service
+### Route53 - Amazon DNS Service
 
-###API Gateway
+### API Gateway
 1. Creating own services
 
-###Direct Connect
+### Direct Connect
 1. Direct connection from Head office to Amazon VPC
 
 ## Developer Tools
+
 ### CodeStar - Code colloboration like Confluence with CI & CD
+
 ### CodeCommit - Source Control
+
 ### CodeBuild - Build system and produces Software packages ready to be deployed
+
 ### CodeDeploy - Deployment service - Apps deployment via EC2, Lambda
+
 ### CodePipeline - CD service with automated scripts to Deploy apps
+
 ### X-Ray - Debug/Inspect the application and troubleshoot performance bottlenecks
+
 ### Cloud9 - IDE
 
 
